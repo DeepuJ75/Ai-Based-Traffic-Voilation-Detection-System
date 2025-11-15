@@ -1,0 +1,95 @@
+# ----------------------------
+# Python cache / temp files
+# ----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.temp
+
+# ----------------------------
+# Virtual environment
+# ----------------------------
+venv/
+env/
+.venv/
+
+# ----------------------------
+# IDE folders
+# ----------------------------
+.idea/
+.vscode/
+*.code-workspace
+
+# ----------------------------
+# OS-specific files
+# ----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----------------------------
+# Build / packaging
+# ----------------------------
+build/
+dist/
+*.egg-info/
+*.spec
+
+# ----------------------------
+# Machine Learning / Models
+# ----------------------------
+weights/
+*.pt
+*.pth
+*.onnx
+*.h5
+models/**/*.pt
+models/**/*.pth
+
+# YOLOv5 / Ultralytics generated outputs
+runs/
+output/
+
+# ----------------------------
+# Datasets / media folders
+# ----------------------------
+dataset/
+frames/
+images/
+test_images_videos/
+qr/
+excels/
+videos/
+captures/
+
+# ----------------------------
+# CSV / XLSX / JSON results
+# ----------------------------
+*.csv
+*.xlsx
+*.xls
+*.json
+
+# ----------------------------
+# Application-specific Ignore
+# ----------------------------
+# GUI temp files
+*.tcl
+*.db
+
+# Large result files
+*.mp4
+*.avi
+*.mkv
+*.png
+*.jpg
+*.jpeg
+
+# ----------------------------
+# Logs & debug
+# ----------------------------
+logs/
+*.log
